@@ -1,0 +1,18 @@
+# WhatsApp Business API Configuration
+WHATSAPP_TOKEN=your_whatsapp_access_token
+WHATSAPP_PHONE_NUMBER_ID=your_phone_number_id
+WHATSAPP_VERIFY_TOKEN=your_verify_token
+
+# Google Sheets Configuration
+GOOGLE_CREDENTIALS_FILE=credentials.json
+GOOGLE_SHEET_ID=your_google_sheet_id
+
+# HR Notification
+HR_GROUP_ID=your_hr_group_whatsapp_id
+
+# File Storage
+UPLOAD_FOLDER=uploads
+
+# Application Settings
+SECRET_KEY=your-secret-key-here
+DEBUG=False
